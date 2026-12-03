@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+build/
+.gradle/
+.git/
+.gitignore
+.idea/
+.vscode/
+*.iml
+HELP.md
